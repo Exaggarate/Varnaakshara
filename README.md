@@ -5,14 +5,14 @@
 # Varnaakshara
 
 **Type in 12 Indian scripts using English transliteration.**<br>
-Free, open-source, system-wide IME for Windows.
+Free, system-wide IME for Windows.
 
 [![Release](https://img.shields.io/github/v/release/Exaggarate/Varnaakshara?color=ea580c&style=flat-square)](https://github.com/Exaggarate/Varnaakshara/releases)
 [![Downloads](https://img.shields.io/github/downloads/Exaggarate/Varnaakshara/total?color=22c55e&style=flat-square)](https://github.com/Exaggarate/Varnaakshara/releases)
-[![License](https://img.shields.io/badge/license-Apache%202.0-blue?style=flat-square)](https://www.apache.org/licenses/LICENSE-2.0)
+[![License](https://img.shields.io/badge/license-Free-22c55e?style=flat-square)](LICENSE)
 [![Website](https://img.shields.io/badge/website-varnaakshara.com-ea580c?style=flat-square)](https://varnaakshara.com)
 
-[**Download**](https://github.com/Exaggarate/Varnaakshara/releases/download/v1.4.0/Varnaakshara_Setup_v1.4.0.exe) · [**Website**](https://varnaakshara.com) · [**How to Type**](https://varnaakshara.com/how-to-type.html) · [**Changelog**](https://varnaakshara.com/changelog.html)
+[**Download**](https://github.com/Exaggarate/Varnaakshara/releases/download/v1.5.0/Varnaakshara_Setup_v1.5.0.exe) · [**Website**](https://varnaakshara.com) · [**How to Type**](https://varnaakshara.com/how-to-type.html) · [**Changelog**](https://varnaakshara.com/changelog.html)
 
 <br>
 
@@ -62,7 +62,7 @@ namaskar   →  নমস্কার     (Bengali)
 
 ## Installation
 
-1. Download [**Varnaakshara_Setup_v1.4.0.exe**](https://github.com/Exaggarate/Varnaakshara/releases/download/v1.4.0/Varnaakshara_Setup_v1.4.0.exe)
+1. Download [**Varnaakshara_Setup_v1.5.0.exe**](https://github.com/Exaggarate/Varnaakshara/releases/download/v1.5.0/Varnaakshara_Setup_v1.5.0.exe)
 2. Run the installer (no admin required — installs to your user profile)
 3. Press **F11** to activate, start typing
 
@@ -101,4 +101,4 @@ Found a bug or want a feature? [Open an issue](https://github.com/Exaggarate/Var
 
 ## License
 
-[Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0) — free forever.
+Free forever — see [LICENSE](LICENSE).
